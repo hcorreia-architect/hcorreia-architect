@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**hcorreia-architect/hcorreia-architect** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Henrique Correia.
 
-Here are some ideas to get you started:
+💻 Analista de Infraestrutura
+🌐 Foco em Redes
+🐧 Linux
+☁️ Cloud
+⚙️ Automação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estudando:
+
+- CCNA
+- RHCSA
+- Azure
+
+Tecnologias:
+
+- Windows Server
+- Linux
+- Cisco
+- Azure
+- PowerShell
+- Bash
+- Git
